@@ -1,0 +1,6 @@
+model,cv_average_precision,cv_std,parameters
+HistGradientBoostingClassifier,0.4491531914512598,0.004201407189965446,"{""max_leaf_nodes"": 31}"
+RandomForestClassifier,0.4367284421874908,0.004219902326689324,"{""max_depth"": null}"
+ExtraTreesClassifier,0.4199862744608156,0.000999847025483669,"{""max_depth"": null}"
+LogisticRegression,0.3989542964574972,0.003295083333662651,"{""C"": 0.1}"
+DecisionTreeClassifier,0.3336369103714778,0.0023655215638224113,"{""max_depth"": null}"

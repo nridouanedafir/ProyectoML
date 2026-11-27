@@ -1,0 +1,13 @@
+{
+  "best_model": "HistGradientBoostingClassifier",
+  "best_cv_average_precision": 0.4491531914512598,
+  "best_parameters": {
+    "classifier": "HistGradientBoostingClassifier(l2_regularization=1.0, random_state=42)",
+    "classifier__max_leaf_nodes": "31"
+  },
+  "random_state": 42,
+  "test_size": 0.2,
+  "cross_validation_folds": 3,
+  "training_rows": 36168,
+  "test_rows": 9043
+}

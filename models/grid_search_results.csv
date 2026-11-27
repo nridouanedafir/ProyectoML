@@ -1,0 +1,12 @@
+model,mean_cv_average_precision,std_cv_average_precision,rank,parameters
+HistGradientBoostingClassifier,0.4491531914512598,0.004201407189965446,1,"{""max_leaf_nodes"": 31}"
+HistGradientBoostingClassifier,0.44439772114296877,0.004730024511055466,2,"{""max_leaf_nodes"": 15}"
+RandomForestClassifier,0.4367284421874908,0.004219902326689324,3,"{""max_depth"": null}"
+RandomForestClassifier,0.42782032506753453,0.0074412567483352066,4,"{""max_depth"": 10}"
+ExtraTreesClassifier,0.4199862744608156,0.000999847025483669,5,"{""max_depth"": null}"
+ExtraTreesClassifier,0.41631811095629917,0.0029305255109737132,6,"{""max_depth"": 10}"
+LogisticRegression,0.3989542964574972,0.003295083333662651,7,"{""C"": 0.1}"
+LogisticRegression,0.3984240585769315,0.003389132417707138,8,"{""C"": 1.0}"
+DecisionTreeClassifier,0.3336369103714778,0.0023655215638224113,9,"{""max_depth"": null}"
+DecisionTreeClassifier,0.31817382362100594,0.002693449505250676,10,"{""max_depth"": 5}"
+DummyClassifier,0.11698186241981862,3.9101237623678415e-05,11,{}
